@@ -1,17 +1,17 @@
 {
  "ok": true,
- "expiracion": 1795812600000,
+ "expiracion": 1795898880000,
  "data": {
   "hash": "c58e3e06abd76c09e3da6bc40c98e51e",
   "name": "San Isidro",
   "url": "https://www.meteored.cl/tiempo-en_San+Isidro-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-321754.html",
   "days": [
    {
-    "start": 1795748400000,
+    "start": 1795834800000,
     "symbol": 1,
     "temperature": {
-     "min": 17.39,
-     "max": 30.07
+     "min": 18.03,
+     "max": 32.17
     },
     "wind": {
      "speed": 16,
@@ -22,42 +22,10 @@
      "total": 0,
      "probability": 0
     },
-    "humidity": 52,
-    "pressure": 1016,
-    "snowline": 3200,
-    "uv_index_max": 11.5,
-    "sun": {
-     "in": 1795768532000,
-     "mid": 1795794106000,
-     "out": 1795819702000
-    },
-    "moon": {
-     "in": 1795832691000,
-     "out": 1795778292000,
-     "symbol": 11,
-     "illumination": 87.06
-    }
-   },
-   {
-    "start": 1795834800000,
-    "symbol": 1,
-    "temperature": {
-     "min": 18.17,
-     "max": 32.11
-    },
-    "wind": {
-     "speed": 15,
-     "gust": 35,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 48,
+    "humidity": 47,
     "pressure": 1014,
-    "snowline": 3900,
-    "uv_index_max": 11.6,
+    "snowline": 4000,
+    "uv_index_max": 11.5,
     "sun": {
      "in": 1795854917000,
      "mid": 1795880527000,
@@ -72,24 +40,24 @@
    },
    {
     "start": 1795921200000,
-    "symbol": 1,
+    "symbol": 3,
     "temperature": {
-     "min": 19.71,
-     "max": 32.02
+     "min": 19.45,
+     "max": 31.53
     },
     "wind": {
      "speed": 15,
-     "gust": 35,
+     "gust": 32,
      "direction": "E"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 51,
+    "humidity": 49,
     "pressure": 1015,
-    "snowline": 3800,
-    "uv_index_max": 11.5,
+    "snowline": 3900,
+    "uv_index_max": 11.3,
     "sun": {
      "in": 1795941303000,
      "mid": 1795966948000,
@@ -106,22 +74,22 @@
     "start": 1796007600000,
     "symbol": 3,
     "temperature": {
-     "min": 21.34,
-     "max": 31.39
+     "min": 20.42,
+     "max": 31.73
     },
     "wind": {
-     "speed": 18,
-     "gust": 37,
-     "direction": "E"
+     "speed": 16,
+     "gust": 38,
+     "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 58,
-    "pressure": 1012,
+    "humidity": 62,
+    "pressure": 1013,
     "snowline": 4000,
-    "uv_index_max": 11.4,
+    "uv_index_max": 11.7,
     "sun": {
      "in": 1796027691000,
      "mid": 1796053369000,
@@ -136,25 +104,25 @@
    },
    {
     "start": 1796094000000,
-    "symbol": 12,
+    "symbol": 34,
     "temperature": {
-     "min": 21.77,
-     "max": 31.02
+     "min": 21.63,
+     "max": 32.07
     },
     "wind": {
-     "speed": 14,
-     "gust": 33,
+     "speed": 17,
+     "gust": 39,
      "direction": "SW"
     },
     "precipitation": {
-     "total": 0.9,
-     "rain": 0.9,
+     "total": 2.3,
+     "rain": 2.3,
      "probability": 80
     },
-    "humidity": 59,
-    "pressure": 1007,
-    "snowline": 3600,
-    "uv_index_max": 12,
+    "humidity": 62,
+    "pressure": 1006,
+    "snowline": 3700,
+    "uv_index_max": 11.8,
     "sun": {
      "in": 1796114081000,
      "mid": 1796139791000,
@@ -165,6 +133,38 @@
      "out": 1796140774000,
      "symbol": 7,
      "illumination": 46
+    }
+   },
+   {
+    "start": 1796180400000,
+    "symbol": 4,
+    "temperature": {
+     "min": 16.38,
+     "max": 24.32
+    },
+    "wind": {
+     "speed": 25,
+     "gust": 50,
+     "direction": "S"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 54,
+    "pressure": 1015,
+    "snowline": 3500,
+    "uv_index_max": 10.9,
+    "sun": {
+     "in": 1796200473000,
+     "mid": 1796226214000,
+     "out": 1796251973000
+    },
+    "moon": {
+     "in": 1796186347000,
+     "out": 1796230928000,
+     "symbol": 6,
+     "illumination": 35.54
     }
    }
   ]

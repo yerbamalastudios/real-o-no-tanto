@@ -1,53 +1,21 @@
 {
  "ok": true,
- "expiracion": 1795812600000,
+ "expiracion": 1795898880000,
  "data": {
   "hash": "77027bc6ac829a041653d7b4ff3a1f30",
   "name": "Quilmes",
   "url": "https://www.meteored.mx/clima_Quilmes-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-16914.html",
   "days": [
    {
-    "start": 1795748400000,
-    "symbol": 1,
-    "temperature": {
-     "min": 17.43,
-     "max": 28.62
-    },
-    "wind": {
-     "speed": 16,
-     "gust": 38,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 57,
-    "pressure": 1016,
-    "snowline": 3100,
-    "uv_index_max": 11.5,
-    "sun": {
-     "in": 1795768432000,
-     "mid": 1795794044000,
-     "out": 1795819677000
-    },
-    "moon": {
-     "in": 1795832670000,
-     "out": 1795778177000,
-     "symbol": 11,
-     "illumination": 87.06
-    }
-   },
-   {
     "start": 1795834800000,
     "symbol": 1,
     "temperature": {
-     "min": 20.26,
-     "max": 30.51
+     "min": 20.64,
+     "max": 30.37
     },
     "wind": {
-     "speed": 17,
-     "gust": 39,
+     "speed": 16,
+     "gust": 37,
      "direction": "NE"
     },
     "precipitation": {
@@ -57,7 +25,7 @@
     "humidity": 51,
     "pressure": 1014,
     "snowline": 3900,
-    "uv_index_max": 11.6,
+    "uv_index_max": 11.5,
     "sun": {
      "in": 1795854816000,
      "mid": 1795880464000,
@@ -72,24 +40,24 @@
    },
    {
     "start": 1795921200000,
-    "symbol": 1,
+    "symbol": 3,
     "temperature": {
-     "min": 21.44,
-     "max": 31.39
+     "min": 21.11,
+     "max": 31.02
     },
     "wind": {
-     "speed": 17,
-     "gust": 33,
+     "speed": 15,
+     "gust": 29,
      "direction": "E"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 52,
+    "humidity": 50,
     "pressure": 1015,
-    "snowline": 3700,
-    "uv_index_max": 11.4,
+    "snowline": 3800,
+    "uv_index_max": 11.3,
     "sun": {
      "in": 1795941202000,
      "mid": 1795966885000,
@@ -104,24 +72,24 @@
    },
    {
     "start": 1796007600000,
-    "symbol": 3,
+    "symbol": 1,
     "temperature": {
-     "min": 21.55,
-     "max": 30.82
+     "min": 20.87,
+     "max": 30.88
     },
     "wind": {
-     "speed": 16,
-     "gust": 34,
+     "speed": 15,
+     "gust": 33,
      "direction": "E"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 58,
+    "humidity": 61,
     "pressure": 1013,
     "snowline": 4000,
-    "uv_index_max": 11.3,
+    "uv_index_max": 11.5,
     "sun": {
      "in": 1796027590000,
      "mid": 1796053307000,
@@ -136,10 +104,10 @@
    },
    {
     "start": 1796094000000,
-    "symbol": 12,
+    "symbol": 34,
     "temperature": {
-     "min": 21.49,
-     "max": 30.69
+     "min": 21.48,
+     "max": 31.71
     },
     "wind": {
      "speed": 17,
@@ -147,14 +115,14 @@
      "direction": "SW"
     },
     "precipitation": {
-     "total": 1.7,
-     "rain": 1.7,
-     "probability": 90
+     "total": 2.6,
+     "rain": 2.6,
+     "probability": 80
     },
-    "humidity": 63,
-    "pressure": 1007,
-    "snowline": 3600,
-    "uv_index_max": 11.9,
+    "humidity": 66,
+    "pressure": 1006,
+    "snowline": 3800,
+    "uv_index_max": 11.8,
     "sun": {
      "in": 1796113980000,
      "mid": 1796139729000,
@@ -165,6 +133,38 @@
      "out": 1796140701000,
      "symbol": 7,
      "illumination": 46
+    }
+   },
+   {
+    "start": 1796180400000,
+    "symbol": 4,
+    "temperature": {
+     "min": 14.56,
+     "max": 23.83
+    },
+    "wind": {
+     "speed": 28,
+     "gust": 57,
+     "direction": "S"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 57,
+    "pressure": 1016,
+    "snowline": 3400,
+    "uv_index_max": 10.9,
+    "sun": {
+     "in": 1796200372000,
+     "mid": 1796226152000,
+     "out": 1796251950000
+    },
+    "moon": {
+     "in": 1796186286000,
+     "out": 1796230866000,
+     "symbol": 6,
+     "illumination": 35.54
     }
    }
   ]
