@@ -1,52 +1,20 @@
 {
  "ok": true,
- "expiracion": 1795898880000,
+ "expiracion": 1795985280000,
  "data": {
   "hash": "6f2daba02c3cd38daee6e2e2f572746e",
   "name": "Lomas del Mirador",
   "url": "https://www.meteored.com.bo/tiempo-en_Lomas+del+Mirador-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-15198.html",
   "days": [
    {
-    "start": 1795834800000,
+    "start": 1795921200000,
     "symbol": 1,
     "temperature": {
-     "min": 20.18,
-     "max": 34.41
+     "min": 21.58,
+     "max": 33.59
     },
     "wind": {
-     "speed": 13,
-     "gust": 36,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 35,
-    "pressure": 1014,
-    "snowline": 3900,
-    "uv_index_max": 11.4,
-    "sun": {
-     "in": 1795854893000,
-     "mid": 1795880528000,
-     "out": 1795906184000
-    },
-    "moon": {
-     "in": 0,
-     "out": 1795869149000,
-     "symbol": 10,
-     "illumination": 78.09
-    }
-   },
-   {
-    "start": 1795921200000,
-    "symbol": 3,
-    "temperature": {
-     "min": 21.39,
-     "max": 33.46
-    },
-    "wind": {
-     "speed": 13,
+     "speed": 14,
      "gust": 39,
      "direction": "NE"
     },
@@ -54,10 +22,10 @@
      "total": 0,
      "probability": 0
     },
-    "humidity": 37,
-    "pressure": 1015,
-    "snowline": 3900,
-    "uv_index_max": 11.3,
+    "humidity": 38,
+    "pressure": 1014,
+    "snowline": 3800,
+    "uv_index_max": 11.2,
     "sun": {
      "in": 1795941279000,
      "mid": 1795966949000,
@@ -74,19 +42,19 @@
     "start": 1796007600000,
     "symbol": 3,
     "temperature": {
-     "min": 21.74,
-     "max": 34.63
+     "min": 22.15,
+     "max": 35.48
     },
     "wind": {
-     "speed": 14,
-     "gust": 40,
-     "direction": "E"
+     "speed": 12,
+     "gust": 35,
+     "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 49,
+    "humidity": 46,
     "pressure": 1012,
     "snowline": 4000,
     "uv_index_max": 11.6,
@@ -106,23 +74,23 @@
     "start": 1796094000000,
     "symbol": 34,
     "temperature": {
-     "min": 21.34,
-     "max": 33.88
+     "min": 20.41,
+     "max": 29.18
     },
     "wind": {
-     "speed": 14,
-     "gust": 46,
-     "direction": "SW"
+     "speed": 10,
+     "gust": 36,
+     "direction": "S"
     },
     "precipitation": {
-     "total": 2.9,
-     "rain": 2.9,
+     "total": 6.8,
+     "rain": 6.8,
      "probability": 80
     },
-    "humidity": 56,
-    "pressure": 1006,
-    "snowline": 3800,
-    "uv_index_max": 11.8,
+    "humidity": 60,
+    "pressure": 1007,
+    "snowline": 3700,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1796114057000,
      "mid": 1796139793000,
@@ -137,24 +105,24 @@
    },
    {
     "start": 1796180400000,
-    "symbol": 4,
+    "symbol": 3,
     "temperature": {
-     "min": 15.89,
-     "max": 24.56
+     "min": 14.27,
+     "max": 23.64
     },
     "wind": {
-     "speed": 22,
-     "gust": 54,
+     "speed": 21,
+     "gust": 52,
      "direction": "S"
     },
     "precipitation": {
      "total": 0,
      "probability": 20
     },
-    "humidity": 52,
-    "pressure": 1016,
+    "humidity": 56,
+    "pressure": 1017,
     "snowline": 3500,
-    "uv_index_max": 10.9,
+    "uv_index_max": 10.8,
     "sun": {
      "in": 1796200449000,
      "mid": 1796226216000,
@@ -165,6 +133,38 @@
      "out": 1796230931000,
      "symbol": 6,
      "illumination": 35.54
+    }
+   },
+   {
+    "start": 1796266800000,
+    "symbol": 1,
+    "temperature": {
+     "min": 9.91,
+     "max": 24.18
+    },
+    "wind": {
+     "speed": 8,
+     "gust": 31,
+     "direction": "NE"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 0
+    },
+    "humidity": 44,
+    "pressure": 1020,
+    "snowline": 3200,
+    "uv_index_max": 10.8,
+    "sun": {
+     "in": 1796286842000,
+     "mid": 1796312639000,
+     "out": 1796338453000
+    },
+    "moon": {
+     "in": 1796274319000,
+     "out": 1796321008000,
+     "symbol": 5,
+     "illumination": 25.96
     }
    }
   ]

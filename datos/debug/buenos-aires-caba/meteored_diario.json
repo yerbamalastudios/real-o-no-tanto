@@ -1,63 +1,31 @@
 {
  "ok": true,
- "expiracion": 1795898880000,
+ "expiracion": 1795985280000,
  "data": {
   "hash": "67648b37efeaade27834b56064c808f4",
   "name": "Buenos Aires",
   "url": "https://www.meteored.com.bo/tiempo-en_Buenos+Aires-America+Sur-Argentina-Ciudad+Autonoma+de+Buenos+Aires-SABE-1-13584.html",
   "days": [
    {
-    "start": 1795834800000,
+    "start": 1795921200000,
     "symbol": 1,
     "temperature": {
-     "min": 20.64,
-     "max": 31.46
-    },
-    "wind": {
-     "speed": 16,
-     "gust": 42,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 42,
-    "pressure": 1014,
-    "snowline": 3900,
-    "uv_index_max": 11.5,
-    "sun": {
-     "in": 1795854869000,
-     "mid": 1795880500000,
-     "out": 1795906151000
-    },
-    "moon": {
-     "in": 0,
-     "out": 1795869124000,
-     "symbol": 10,
-     "illumination": 78.09
-    }
-   },
-   {
-    "start": 1795921200000,
-    "symbol": 3,
-    "temperature": {
-     "min": 21.84,
-     "max": 31.44
+     "min": 22.08,
+     "max": 31.56
     },
     "wind": {
      "speed": 13,
-     "gust": 33,
+     "gust": 31,
      "direction": "E"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 45,
-    "pressure": 1015,
-    "snowline": 3900,
-    "uv_index_max": 11.3,
+    "humidity": 46,
+    "pressure": 1014,
+    "snowline": 3800,
+    "uv_index_max": 11.2,
     "sun": {
      "in": 1795941255000,
      "mid": 1795966921000,
@@ -72,22 +40,22 @@
    },
    {
     "start": 1796007600000,
-    "symbol": 3,
+    "symbol": 1,
     "temperature": {
-     "min": 22.21,
-     "max": 31.13
+     "min": 22.54,
+     "max": 31.74
     },
     "wind": {
-     "speed": 16,
-     "gust": 40,
+     "speed": 15,
+     "gust": 39,
      "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 58,
-    "pressure": 1013,
+    "humidity": 56,
+    "pressure": 1012,
     "snowline": 4000,
     "uv_index_max": 11.6,
     "sun": {
@@ -106,23 +74,23 @@
     "start": 1796094000000,
     "symbol": 34,
     "temperature": {
-     "min": 22.29,
-     "max": 31.72
+     "min": 20.64,
+     "max": 28.4
     },
     "wind": {
-     "speed": 17,
-     "gust": 44,
-     "direction": "SW"
+     "speed": 13,
+     "gust": 36,
+     "direction": "S"
     },
     "precipitation": {
-     "total": 2.7,
-     "rain": 2.7,
+     "total": 6.9,
+     "rain": 6.9,
      "probability": 80
     },
-    "humidity": 60,
-    "pressure": 1006,
-    "snowline": 3800,
-    "uv_index_max": 11.8,
+    "humidity": 63,
+    "pressure": 1007,
+    "snowline": 3700,
+    "uv_index_max": 12.4,
     "sun": {
      "in": 1796114033000,
      "mid": 1796139765000,
@@ -137,24 +105,24 @@
    },
    {
     "start": 1796180400000,
-    "symbol": 4,
+    "symbol": 3,
     "temperature": {
-     "min": 15.98,
-     "max": 24.3
+     "min": 14.93,
+     "max": 23.74
     },
     "wind": {
-     "speed": 26,
-     "gust": 59,
+     "speed": 25,
+     "gust": 58,
      "direction": "S"
     },
     "precipitation": {
      "total": 0,
      "probability": 20
     },
-    "humidity": 53,
-    "pressure": 1016,
+    "humidity": 55,
+    "pressure": 1017,
     "snowline": 3500,
-    "uv_index_max": 10.9,
+    "uv_index_max": 10.8,
     "sun": {
      "in": 1796200425000,
      "mid": 1796226188000,
@@ -165,6 +133,38 @@
      "out": 1796230901000,
      "symbol": 6,
      "illumination": 35.54
+    }
+   },
+   {
+    "start": 1796266800000,
+    "symbol": 1,
+    "temperature": {
+     "min": 11.06,
+     "max": 22.73
+    },
+    "wind": {
+     "speed": 12,
+     "gust": 35,
+     "direction": "NE"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 0
+    },
+    "humidity": 45,
+    "pressure": 1020,
+    "snowline": 3200,
+    "uv_index_max": 10.7,
+    "sun": {
+     "in": 1796286819000,
+     "mid": 1796312611000,
+     "out": 1796338420000
+    },
+    "moon": {
+     "in": 1796274292000,
+     "out": 1796320977000,
+     "symbol": 5,
+     "illumination": 25.96
     }
    }
   ]
