@@ -1,49 +1,17 @@
 {
  "ok": true,
- "expiracion": 1795985280000,
+ "expiracion": 1796092680000,
  "data": {
   "hash": "6f2daba02c3cd38daee6e2e2f572746e",
   "name": "Lomas del Mirador",
   "url": "https://www.meteored.com.bo/tiempo-en_Lomas+del+Mirador-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-15198.html",
   "days": [
    {
-    "start": 1795921200000,
-    "symbol": 1,
-    "temperature": {
-     "min": 21.58,
-     "max": 33.59
-    },
-    "wind": {
-     "speed": 14,
-     "gust": 39,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 38,
-    "pressure": 1014,
-    "snowline": 3800,
-    "uv_index_max": 11.2,
-    "sun": {
-     "in": 1795941279000,
-     "mid": 1795966949000,
-     "out": 1795992639000
-    },
-    "moon": {
-     "in": 1795921643000,
-     "out": 1795959915000,
-     "symbol": 9,
-     "illumination": 67.82
-    }
-   },
-   {
     "start": 1796007600000,
     "symbol": 3,
     "temperature": {
-     "min": 22.15,
-     "max": 35.48
+     "min": 22.16,
+     "max": 35.24
     },
     "wind": {
      "speed": 12,
@@ -54,7 +22,7 @@
      "total": 0,
      "probability": 0
     },
-    "humidity": 46,
+    "humidity": 44,
     "pressure": 1012,
     "snowline": 4000,
     "uv_index_max": 11.6,
@@ -74,23 +42,23 @@
     "start": 1796094000000,
     "symbol": 34,
     "temperature": {
-     "min": 20.41,
-     "max": 29.18
+     "min": 19.98,
+     "max": 29.77
     },
     "wind": {
-     "speed": 10,
-     "gust": 36,
-     "direction": "S"
+     "speed": 12,
+     "gust": 42,
+     "direction": "SW"
     },
     "precipitation": {
-     "total": 6.8,
-     "rain": 6.8,
-     "probability": 80
+     "total": 14.1,
+     "rain": 14.1,
+     "probability": 90
     },
-    "humidity": 60,
+    "humidity": 73,
     "pressure": 1007,
     "snowline": 3700,
-    "uv_index_max": 12.3,
+    "uv_index_max": 12.5,
     "sun": {
      "in": 1796114057000,
      "mid": 1796139793000,
@@ -105,24 +73,25 @@
    },
    {
     "start": 1796180400000,
-    "symbol": 3,
+    "symbol": 12,
     "temperature": {
-     "min": 14.27,
-     "max": 23.64
+     "min": 13.93,
+     "max": 22.32
     },
     "wind": {
-     "speed": 21,
-     "gust": 52,
+     "speed": 24,
+     "gust": 60,
      "direction": "S"
     },
     "precipitation": {
-     "total": 0,
-     "probability": 20
+     "total": 0.1,
+     "rain": 0.1,
+     "probability": 30
     },
-    "humidity": 56,
-    "pressure": 1017,
-    "snowline": 3500,
-    "uv_index_max": 10.8,
+    "humidity": 61,
+    "pressure": 1016,
+    "snowline": 3300,
+    "uv_index_max": 11.1,
     "sun": {
      "in": 1796200449000,
      "mid": 1796226216000,
@@ -139,22 +108,22 @@
     "start": 1796266800000,
     "symbol": 1,
     "temperature": {
-     "min": 9.91,
-     "max": 24.18
+     "min": 9.13,
+     "max": 23.67
     },
     "wind": {
-     "speed": 8,
-     "gust": 31,
-     "direction": "NE"
+     "speed": 9,
+     "gust": 26,
+     "direction": "SE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 44,
-    "pressure": 1020,
-    "snowline": 3200,
-    "uv_index_max": 10.8,
+    "humidity": 39,
+    "pressure": 1022,
+    "snowline": 3000,
+    "uv_index_max": 11.1,
     "sun": {
      "in": 1796286842000,
      "mid": 1796312639000,
@@ -165,6 +134,38 @@
      "out": 1796321008000,
      "symbol": 5,
      "illumination": 25.96
+    }
+   },
+   {
+    "start": 1796353200000,
+    "symbol": 3,
+    "temperature": {
+     "min": 13.5,
+     "max": 29.32
+    },
+    "wind": {
+     "speed": 9,
+     "gust": 27,
+     "direction": "NW"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 0
+    },
+    "humidity": 44,
+    "pressure": 1019,
+    "snowline": 3700,
+    "uv_index_max": 11.4,
+    "sun": {
+     "in": 1796373238000,
+     "mid": 1796399063000,
+     "out": 1796424905000
+    },
+    "moon": {
+     "in": 1796362314000,
+     "out": 1796411063000,
+     "symbol": 4,
+     "illumination": 17.57
     }
    }
   ]

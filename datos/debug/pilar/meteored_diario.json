@@ -1,60 +1,28 @@
 {
  "ok": true,
- "expiracion": 1795985280000,
+ "expiracion": 1796092680000,
  "data": {
   "hash": "7e39e2716e13a8e53f081813e19aec9f",
   "name": "Pilar",
   "url": "https://www.meteored.cr/tiempo-en_Pilar-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-16910.html",
   "days": [
    {
-    "start": 1795921200000,
-    "symbol": 1,
+    "start": 1796007600000,
+    "symbol": 3,
     "temperature": {
-     "min": 17.88,
-     "max": 33.2
+     "min": 19.2,
+     "max": 34.42
     },
     "wind": {
-     "speed": 13,
-     "gust": 28,
-     "direction": "NE"
+     "speed": 11,
+     "gust": 27,
+     "direction": "E"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
     "humidity": 47,
-    "pressure": 1014,
-    "snowline": 3800,
-    "uv_index_max": 11.3,
-    "sun": {
-     "in": 1795941398000,
-     "mid": 1795967039000,
-     "out": 1795992699000
-    },
-    "moon": {
-     "in": 1795921709000,
-     "out": 1795960032000,
-     "symbol": 9,
-     "illumination": 67.82
-    }
-   },
-   {
-    "start": 1796007600000,
-    "symbol": 3,
-    "temperature": {
-     "min": 19.06,
-     "max": 33.91
-    },
-    "wind": {
-     "speed": 12,
-     "gust": 30,
-     "direction": "N"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 49,
     "pressure": 1012,
     "snowline": 4000,
     "uv_index_max": 11.7,
@@ -74,23 +42,23 @@
     "start": 1796094000000,
     "symbol": 34,
     "temperature": {
-     "min": 20.03,
-     "max": 29.19
+     "min": 19.33,
+     "max": 29.51
     },
     "wind": {
-     "speed": 12,
-     "gust": 39,
-     "direction": "S"
+     "speed": 21,
+     "gust": 47,
+     "direction": "W"
     },
     "precipitation": {
-     "total": 6.5,
-     "rain": 6.5,
-     "probability": 70
+     "total": 15.9,
+     "rain": 15.9,
+     "probability": 80
     },
-    "humidity": 66,
+    "humidity": 80,
     "pressure": 1007,
     "snowline": 3700,
-    "uv_index_max": 12.3,
+    "uv_index_max": 12.6,
     "sun": {
      "in": 1796114177000,
      "mid": 1796139883000,
@@ -107,22 +75,22 @@
     "start": 1796180400000,
     "symbol": 3,
     "temperature": {
-     "min": 14.51,
-     "max": 23.82
+     "min": 13.57,
+     "max": 22.56
     },
     "wind": {
-     "speed": 26,
-     "gust": 53,
+     "speed": 29,
+     "gust": 62,
      "direction": "S"
     },
     "precipitation": {
      "total": 0,
      "probability": 20
     },
-    "humidity": 59,
-    "pressure": 1017,
-    "snowline": 3500,
-    "uv_index_max": 10.8,
+    "humidity": 64,
+    "pressure": 1016,
+    "snowline": 3400,
+    "uv_index_max": 11.2,
     "sun": {
      "in": 1796200569000,
      "mid": 1796226306000,
@@ -139,22 +107,22 @@
     "start": 1796266800000,
     "symbol": 1,
     "temperature": {
-     "min": 9.69,
-     "max": 24.39
+     "min": 9.12,
+     "max": 23.29
     },
     "wind": {
-     "speed": 11,
-     "gust": 26,
-     "direction": "NE"
+     "speed": 12,
+     "gust": 21,
+     "direction": "SE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 50,
-    "pressure": 1019,
-    "snowline": 3300,
-    "uv_index_max": 10.7,
+    "humidity": 49,
+    "pressure": 1022,
+    "snowline": 3200,
+    "uv_index_max": 11.1,
     "sun": {
      "in": 1796286963000,
      "mid": 1796312729000,
@@ -165,6 +133,38 @@
      "out": 1796321091000,
      "symbol": 5,
      "illumination": 25.96
+    }
+   },
+   {
+    "start": 1796353200000,
+    "symbol": 3,
+    "temperature": {
+     "min": 11.57,
+     "max": 27.8
+    },
+    "wind": {
+     "speed": 11,
+     "gust": 27,
+     "direction": "NW"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 0
+    },
+    "humidity": 53,
+    "pressure": 1019,
+    "snowline": 3700,
+    "uv_index_max": 11.4,
+    "sun": {
+     "in": 1796373359000,
+     "mid": 1796399153000,
+     "out": 1796424963000
+    },
+    "moon": {
+     "in": 1796362419000,
+     "out": 1796411139000,
+     "symbol": 4,
+     "illumination": 17.57
     }
    }
   ]
