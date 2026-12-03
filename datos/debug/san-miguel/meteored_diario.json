@@ -1,60 +1,28 @@
 {
  "ok": true,
- "expiracion": 1796222400000,
+ "expiracion": 1796308800000,
  "data": {
   "hash": "215cdc3e58ddc6246d13b9fca5d26bac",
   "name": "San Miguel del Monte",
   "url": "https://www.meteored.com.ar/tiempo-en_San+Miguel+del+Monte-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-16091.html",
   "days": [
    {
-    "start": 1796180400000,
-    "symbol": 3,
-    "temperature": {
-     "min": 12.27,
-     "max": 20.9
-    },
-    "wind": {
-     "speed": 30,
-     "gust": 58,
-     "direction": "S"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 58,
-    "pressure": 1017,
-    "snowline": 2600,
-    "uv_index_max": 10.9,
-    "sun": {
-     "in": 1796200395000,
-     "mid": 1796226284000,
-     "out": 1796252192000
-    },
-    "moon": {
-     "in": 1796186426000,
-     "out": 1796231012000,
-     "symbol": 6,
-     "illumination": 35.54
-    }
-   },
-   {
     "start": 1796266800000,
     "symbol": 1,
     "temperature": {
-     "min": 8.01,
-     "max": 22.36
+     "min": 7.99,
+     "max": 21.84
     },
     "wind": {
-     "speed": 10,
-     "gust": 22,
-     "direction": "SE"
+     "speed": 9,
+     "gust": 25,
+     "direction": "W"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 60,
+    "humidity": 61,
     "pressure": 1023,
     "snowline": 2500,
     "uv_index_max": 11.2,
@@ -74,22 +42,22 @@
     "start": 1796353200000,
     "symbol": 3,
     "temperature": {
-     "min": 12.29,
-     "max": 27.08
+     "min": 11.76,
+     "max": 26.8
     },
     "wind": {
-     "speed": 15,
-     "gust": 32,
+     "speed": 14,
+     "gust": 30,
      "direction": "NW"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 53,
+    "humidity": 58,
     "pressure": 1020,
-    "snowline": 3800,
-    "uv_index_max": 12.1,
+    "snowline": 3900,
+    "uv_index_max": 11.9,
     "sun": {
      "in": 1796373183000,
      "mid": 1796399132000,
@@ -104,25 +72,24 @@
    },
    {
     "start": 1796439600000,
-    "symbol": 12,
+    "symbol": 4,
     "temperature": {
-     "min": 13.6,
-     "max": 28.78
+     "min": 13.48,
+     "max": 28.72
     },
     "wind": {
      "speed": 15,
-     "gust": 32,
+     "gust": 31,
      "direction": "N"
     },
     "precipitation": {
-     "total": 1.3,
-     "rain": 1.3,
-     "probability": 50
+     "total": 0,
+     "probability": 20
     },
-    "humidity": 58,
-    "pressure": 1012,
+    "humidity": 55,
+    "pressure": 1013,
     "snowline": 3800,
-    "uv_index_max": 12.7,
+    "uv_index_max": 13.1,
     "sun": {
      "in": 1796459580000,
      "mid": 1796485556000,
@@ -139,23 +106,23 @@
     "start": 1796526000000,
     "symbol": 34,
     "temperature": {
-     "min": 15.65,
-     "max": 30.23
+     "min": 16.75,
+     "max": 29.98
     },
     "wind": {
-     "speed": 22,
+     "speed": 19,
      "gust": 47,
-     "direction": "W"
+     "direction": "NW"
     },
     "precipitation": {
-     "total": 0.5,
-     "rain": 0.5,
-     "probability": 70
+     "total": 1.1,
+     "rain": 1.1,
+     "probability": 60
     },
-    "humidity": 61,
-    "pressure": 1003,
+    "humidity": 69,
+    "pressure": 1005,
     "snowline": 3500,
-    "uv_index_max": 11.4,
+    "uv_index_max": 11.7,
     "sun": {
      "in": 1796545979000,
      "mid": 1796571982000,
@@ -166,6 +133,38 @@
      "out": 1796591391000,
      "symbol": 2,
      "illumination": 5.35
+    }
+   },
+   {
+    "start": 1796612400000,
+    "symbol": 1,
+    "temperature": {
+     "min": 16.79,
+     "max": 29.18
+    },
+    "wind": {
+     "speed": 17,
+     "gust": 34,
+     "direction": "E"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 10
+    },
+    "humidity": 59,
+    "pressure": 1008,
+    "snowline": 3500,
+    "uv_index_max": 12,
+    "sun": {
+     "in": 1796632380000,
+     "mid": 1796658407000,
+     "out": 1796684449000
+    },
+    "moon": {
+     "in": 1796627192000,
+     "out": 1796681411000,
+     "symbol": 1,
+     "illumination": 1.83
     }
    }
   ]
