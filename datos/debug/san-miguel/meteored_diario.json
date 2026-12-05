@@ -1,52 +1,20 @@
 {
  "ok": true,
- "expiracion": 1796417040000,
+ "expiracion": 1796503380000,
  "data": {
   "hash": "215cdc3e58ddc6246d13b9fca5d26bac",
   "name": "San Miguel del Monte",
   "url": "https://www.meteored.com.ar/tiempo-en_San+Miguel+del+Monte-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-16091.html",
   "days": [
    {
-    "start": 1796353200000,
-    "symbol": 3,
+    "start": 1796439600000,
+    "symbol": 4,
     "temperature": {
-     "min": 12.18,
-     "max": 27.25
+     "min": 13.59,
+     "max": 29.06
     },
     "wind": {
      "speed": 15,
-     "gust": 29,
-     "direction": "NW"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 54,
-    "pressure": 1020,
-    "snowline": 3700,
-    "uv_index_max": 12.3,
-    "sun": {
-     "in": 1796373183000,
-     "mid": 1796399132000,
-     "out": 1796425097000
-    },
-    "moon": {
-     "in": 1796362328000,
-     "out": 1796411207000,
-     "symbol": 4,
-     "illumination": 17.57
-    }
-   },
-   {
-    "start": 1796439600000,
-    "symbol": 3,
-    "temperature": {
-     "min": 14.1,
-     "max": 28.5
-    },
-    "wind": {
-     "speed": 16,
      "gust": 32,
      "direction": "N"
     },
@@ -54,7 +22,7 @@
      "total": 0,
      "probability": 20
     },
-    "humidity": 57,
+    "humidity": 54,
     "pressure": 1013,
     "snowline": 3900,
     "uv_index_max": 13.1,
@@ -74,23 +42,23 @@
     "start": 1796526000000,
     "symbol": 34,
     "temperature": {
-     "min": 17.06,
-     "max": 28.28
+     "min": 17.59,
+     "max": 29.54
     },
     "wind": {
-     "speed": 18,
-     "gust": 37,
-     "direction": "NW"
+     "speed": 21,
+     "gust": 57,
+     "direction": "SW"
     },
     "precipitation": {
-     "total": 2.3,
-     "rain": 2.3,
-     "probability": 60
+     "total": 1.7,
+     "rain": 1.7,
+     "probability": 70
     },
-    "humidity": 74,
+    "humidity": 68,
     "pressure": 1006,
-    "snowline": 3600,
-    "uv_index_max": 12.2,
+    "snowline": 3500,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1796545979000,
      "mid": 1796571982000,
@@ -107,22 +75,22 @@
     "start": 1796612400000,
     "symbol": 3,
     "temperature": {
-     "min": 16.33,
-     "max": 27.91
+     "min": 17.06,
+     "max": 29.5
     },
     "wind": {
-     "speed": 17,
-     "gust": 36,
-     "direction": "SE"
+     "speed": 21,
+     "gust": 41,
+     "direction": "E"
     },
     "precipitation": {
      "total": 0,
-     "probability": 10
+     "probability": 0
     },
-    "humidity": 65,
+    "humidity": 70,
     "pressure": 1008,
     "snowline": 3500,
-    "uv_index_max": 12,
+    "uv_index_max": 12.2,
     "sun": {
      "in": 1796632380000,
      "mid": 1796658407000,
@@ -139,21 +107,21 @@
     "start": 1796698800000,
     "symbol": 4,
     "temperature": {
-     "min": 14.72,
-     "max": 29.5
+     "min": 15.6,
+     "max": 27.57
     },
     "wind": {
-     "speed": 14,
-     "gust": 27,
+     "speed": 13,
+     "gust": 29,
      "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 20
     },
-    "humidity": 58,
-    "pressure": 1012,
-    "snowline": 3400,
+    "humidity": 73,
+    "pressure": 1011,
+    "snowline": 3300,
     "uv_index_max": 11.9,
     "sun": {
      "in": 1796718783000,
@@ -165,6 +133,39 @@
      "out": 1796771249000,
      "symbol": 0,
      "illumination": 0.15
+    }
+   },
+   {
+    "start": 1796785200000,
+    "symbol": 34,
+    "temperature": {
+     "min": 16.43,
+     "max": 21.64
+    },
+    "wind": {
+     "speed": 16,
+     "gust": 34,
+     "direction": "S"
+    },
+    "precipitation": {
+     "total": 26.1,
+     "rain": 26.1,
+     "probability": 90
+    },
+    "humidity": 95,
+    "pressure": 1007,
+    "snowline": 3500,
+    "uv_index_max": 12.3,
+    "sun": {
+     "in": 1796805188000,
+     "mid": 1796831260000,
+     "out": 1796857345000
+    },
+    "moon": {
+     "in": 1796805283000,
+     "out": 1796860792000,
+     "symbol": 27,
+     "illumination": 0.32
     }
    }
   ]
