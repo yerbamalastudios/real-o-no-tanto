@@ -1,62 +1,31 @@
 {
  "ok": true,
- "expiracion": 1796697540000,
+ "expiracion": 1796783880000,
  "data": {
   "hash": "7e39e2716e13a8e53f081813e19aec9f",
   "name": "Pilar",
   "url": "https://www.meteored.cr/tiempo-en_Pilar-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-16910.html",
   "days": [
    {
-    "start": 1796612400000,
-    "symbol": 3,
-    "temperature": {
-     "min": 19.44,
-     "max": 31.99
-    },
-    "wind": {
-     "speed": 23,
-     "gust": 48,
-     "direction": "E"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 10
-    },
-    "humidity": 63,
-    "pressure": 1008,
-    "snowline": 3700,
-    "uv_index_max": 12.3,
-    "sun": {
-     "in": 1796632559000,
-     "mid": 1796658429000,
-     "out": 1796684312000
-    },
-    "moon": {
-     "in": 1796627385000,
-     "out": 1796681246000,
-     "symbol": 1,
-     "illumination": 1.83
-    }
-   },
-   {
     "start": 1796698800000,
-    "symbol": 3,
+    "symbol": 12,
     "temperature": {
-     "min": 17.18,
-     "max": 30.73
+     "min": 17.67,
+     "max": 28.65
     },
     "wind": {
-     "speed": 14,
-     "gust": 27,
+     "speed": 16,
+     "gust": 33,
      "direction": "E"
     },
     "precipitation": {
-     "total": 0,
-     "probability": 20
+     "total": 0.6,
+     "rain": 0.6,
+     "probability": 50
     },
-    "humidity": 58,
-    "pressure": 1011,
-    "snowline": 3500,
+    "humidity": 62,
+    "pressure": 1012,
+    "snowline": 3400,
     "uv_index_max": 12.4,
     "sun": {
      "in": 1796718963000,
@@ -74,23 +43,23 @@
     "start": 1796785200000,
     "symbol": 34,
     "temperature": {
-     "min": 18.19,
-     "max": 24.79
+     "min": 18.09,
+     "max": 26.85
     },
     "wind": {
-     "speed": 15,
-     "gust": 37,
-     "direction": "NE"
+     "speed": 18,
+     "gust": 34,
+     "direction": "W"
     },
     "precipitation": {
-     "total": 18.1,
-     "rain": 18.1,
+     "total": 17.4,
+     "rain": 17.4,
      "probability": 90
     },
-    "humidity": 86,
+    "humidity": 81,
     "pressure": 1006,
     "snowline": 3600,
-    "uv_index_max": 12.6,
+    "uv_index_max": 12.8,
     "sun": {
      "in": 1796805369000,
      "mid": 1796831282000,
@@ -107,22 +76,22 @@
     "start": 1796871600000,
     "symbol": 3,
     "temperature": {
-     "min": 16.4,
-     "max": 30.06
+     "min": 17.49,
+     "max": 28.65
     },
     "wind": {
-     "speed": 16,
-     "gust": 30,
+     "speed": 23,
+     "gust": 42,
      "direction": "W"
     },
     "precipitation": {
      "total": 0,
      "probability": 20
     },
-    "humidity": 65,
-    "pressure": 1004,
-    "snowline": 3400,
-    "uv_index_max": 12.2,
+    "humidity": 68,
+    "pressure": 1003,
+    "snowline": 3600,
+    "uv_index_max": 12.1,
     "sun": {
      "in": 1796891777000,
      "mid": 1796917709000,
@@ -137,24 +106,25 @@
    },
    {
     "start": 1796958000000,
-    "symbol": 4,
+    "symbol": 12,
     "temperature": {
-     "min": 19.21,
-     "max": 27.72
+     "min": 18.76,
+     "max": 30.5
     },
     "wind": {
-     "speed": 14,
-     "gust": 31,
-     "direction": "S"
+     "speed": 13,
+     "gust": 23,
+     "direction": "SE"
     },
     "precipitation": {
-     "total": 0,
-     "probability": 20
+     "total": 0.5,
+     "rain": 0.5,
+     "probability": 50
     },
-    "humidity": 58,
+    "humidity": 66,
     "pressure": 1009,
     "snowline": 3200,
-    "uv_index_max": 11.2,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1796978187000,
      "mid": 1797004136000,
@@ -165,6 +135,38 @@
      "out": 1797038600000,
      "symbol": 26,
      "illumination": 5.89
+    }
+   },
+   {
+    "start": 1797044400000,
+    "symbol": 3,
+    "temperature": {
+     "min": 19.31,
+     "max": 29.92
+    },
+    "wind": {
+     "speed": 19,
+     "gust": 39,
+     "direction": "E"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 63,
+    "pressure": 1009,
+    "snowline": 3400,
+    "uv_index_max": 12.2,
+    "sun": {
+     "in": 1797064599000,
+     "mid": 1797090564000,
+     "out": 1797116539000
+    },
+    "moon": {
+     "in": 1797074741000,
+     "out": 1797127077000,
+     "symbol": 25,
+     "illumination": 11.07
     }
    }
   ]
