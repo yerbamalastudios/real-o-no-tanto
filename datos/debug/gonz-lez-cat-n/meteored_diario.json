@@ -1,64 +1,32 @@
 {
  "ok": true,
- "expiracion": 1796783880000,
+ "expiracion": 1796870220000,
  "data": {
   "hash": "c53116e7067472db7e4c8aac9d6bf1d2",
   "name": "Gonzalez Catan",
   "url": "https://www.meteored.com.bo/tiempo-en_Gonzalez+Catan-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-322227.html",
   "days": [
    {
-    "start": 1796698800000,
-    "symbol": 3,
-    "temperature": {
-     "min": 18.3,
-     "max": 28.69
-    },
-    "wind": {
-     "speed": 15,
-     "gust": 30,
-     "direction": "E"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 10
-    },
-    "humidity": 59,
-    "pressure": 1012,
-    "snowline": 3400,
-    "uv_index_max": 12.4,
-    "sun": {
-     "in": 1796718848000,
-     "mid": 1796744791000,
-     "out": 1796770747000
-    },
-    "moon": {
-     "in": 1796716143000,
-     "out": 1796771069000,
-     "symbol": 0,
-     "illumination": 0.15
-    }
-   },
-   {
     "start": 1796785200000,
     "symbol": 34,
     "temperature": {
-     "min": 18.62,
-     "max": 27.95
+     "min": 19.29,
+     "max": 30.06
     },
     "wind": {
-     "speed": 14,
-     "gust": 36,
-     "direction": "NE"
+     "speed": 16,
+     "gust": 39,
+     "direction": "E"
     },
     "precipitation": {
-     "total": 18.3,
-     "rain": 18.3,
+     "total": 15.4,
+     "rain": 15.4,
      "probability": 90
     },
-    "humidity": 75,
-    "pressure": 1006,
-    "snowline": 3600,
-    "uv_index_max": 12.7,
+    "humidity": 64,
+    "pressure": 1005,
+    "snowline": 3500,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1796805253000,
      "mid": 1796831218000,
@@ -75,23 +43,23 @@
     "start": 1796871600000,
     "symbol": 12,
     "temperature": {
-     "min": 17.52,
-     "max": 28.77
+     "min": 16.64,
+     "max": 28.93
     },
     "wind": {
-     "speed": 23,
-     "gust": 54,
+     "speed": 27,
+     "gust": 55,
      "direction": "SW"
     },
     "precipitation": {
-     "total": 0.4,
-     "rain": 0.4,
-     "probability": 60
+     "total": 2.3,
+     "rain": 2.3,
+     "probability": 90
     },
-    "humidity": 67,
-    "pressure": 1003,
-    "snowline": 3600,
-    "uv_index_max": 12,
+    "humidity": 61,
+    "pressure": 1002,
+    "snowline": 3500,
+    "uv_index_max": 12.1,
     "sun": {
      "in": 1796891661000,
      "mid": 1796917645000,
@@ -108,22 +76,22 @@
     "start": 1796958000000,
     "symbol": 12,
     "temperature": {
-     "min": 18.15,
-     "max": 29.9
+     "min": 18.13,
+     "max": 26.19
     },
     "wind": {
-     "speed": 12,
-     "gust": 31,
+     "speed": 11,
+     "gust": 24,
      "direction": "E"
     },
     "precipitation": {
-     "total": 0.8,
-     "rain": 0.8,
-     "probability": 50
+     "total": 2.3,
+     "rain": 2.3,
+     "probability": 70
     },
-    "humidity": 71,
-    "pressure": 1009,
-    "snowline": 3200,
+    "humidity": 75,
+    "pressure": 1010,
+    "snowline": 3300,
     "uv_index_max": 12.2,
     "sun": {
      "in": 1796978071000,
@@ -141,22 +109,22 @@
     "start": 1797044400000,
     "symbol": 3,
     "temperature": {
-     "min": 19.88,
-     "max": 28.91
+     "min": 18.96,
+     "max": 28.25
     },
     "wind": {
-     "speed": 16,
-     "gust": 39,
-     "direction": "E"
+     "speed": 15,
+     "gust": 37,
+     "direction": "NE"
     },
     "precipitation": {
      "total": 0,
-     "probability": 20
+     "probability": 10
     },
     "humidity": 64,
-    "pressure": 1009,
-    "snowline": 3400,
-    "uv_index_max": 12,
+    "pressure": 1010,
+    "snowline": 3300,
+    "uv_index_max": 12.1,
     "sun": {
      "in": 1797064482000,
      "mid": 1797090500000,
@@ -167,6 +135,38 @@
      "out": 1797127057000,
      "symbol": 25,
      "illumination": 11.07
+    }
+   },
+   {
+    "start": 1797130800000,
+    "symbol": 3,
+    "temperature": {
+     "min": 20.01,
+     "max": 30.97
+    },
+    "wind": {
+     "speed": 15,
+     "gust": 37,
+     "direction": "NE"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 61,
+    "pressure": 1007,
+    "snowline": 3700,
+    "uv_index_max": 11.5,
+    "sun": {
+     "in": 1797150896000,
+     "mid": 1797176929000,
+     "out": 1797202970000
+    },
+    "moon": {
+     "in": 1797164552000,
+     "out": 1797215262000,
+     "symbol": 24,
+     "illumination": 17.64
     }
    }
   ]
