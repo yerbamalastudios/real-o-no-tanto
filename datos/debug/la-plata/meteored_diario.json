@@ -1,98 +1,31 @@
 {
  "ok": true,
- "expiracion": 1796870220000,
+ "expiracion": 1796979060000,
  "data": {
   "hash": "72e81151000f1f0ec999a9bd9efb70ed",
   "name": "La Plata",
   "url": "https://www.meteored.com.bo/tiempo-en_La+Plata-America+Sur-Argentina-Provincia+de+Buenos+Aires-SADL-1-16930.html",
   "days": [
    {
-    "start": 1796785200000,
-    "symbol": 34,
-    "temperature": {
-     "min": 19.72,
-     "max": 29.1
-    },
-    "wind": {
-     "speed": 21,
-     "gust": 42,
-     "direction": "E"
-    },
-    "precipitation": {
-     "total": 15.3,
-     "rain": 15.3,
-     "probability": 90
-    },
-    "humidity": 66,
-    "pressure": 1005,
-    "snowline": 3400,
-    "uv_index_max": 12.2,
-    "sun": {
-     "in": 1796805065000,
-     "mid": 1796831054000,
-     "out": 1796857056000
-    },
-    "moon": {
-     "in": 1796805175000,
-     "out": 1796860473000,
-     "symbol": 27,
-     "illumination": 0.32
-    }
-   },
-   {
-    "start": 1796871600000,
-    "symbol": 14,
-    "temperature": {
-     "min": 16.82,
-     "max": 28.18
-    },
-    "wind": {
-     "speed": 29,
-     "gust": 61,
-     "direction": "SW"
-    },
-    "precipitation": {
-     "total": 5.3,
-     "rain": 5.3,
-     "probability": 90
-    },
-    "humidity": 66,
-    "pressure": 1001,
-    "snowline": 3500,
-    "uv_index_max": 11.9,
-    "sun": {
-     "in": 1796891472000,
-     "mid": 1796917481000,
-     "out": 1796943502000
-    },
-    "moon": {
-     "in": 1796894730000,
-     "out": 1796949650000,
-     "symbol": 27,
-     "illumination": 2.26
-    }
-   },
-   {
     "start": 1796958000000,
-    "symbol": 12,
+    "symbol": 4,
     "temperature": {
-     "min": 17.16,
-     "max": 25.62
+     "min": 15.98,
+     "max": 25.33
     },
     "wind": {
      "speed": 12,
-     "gust": 29,
+     "gust": 31,
      "direction": "E"
     },
     "precipitation": {
-     "total": 0.3,
-     "rain": 0.3,
-     "probability": 50
+     "total": 0,
+     "probability": 20
     },
-    "humidity": 72,
+    "humidity": 71,
     "pressure": 1011,
-    "snowline": 3200,
-    "uv_index_max": 12.2,
+    "snowline": 3300,
+    "uv_index_max": 12.1,
     "sun": {
      "in": 1796977882000,
      "mid": 1797003909000,
@@ -109,17 +42,17 @@
     "start": 1797044400000,
     "symbol": 3,
     "temperature": {
-     "min": 18.89,
-     "max": 26.4
+     "min": 19.45,
+     "max": 26.73
     },
     "wind": {
-     "speed": 17,
-     "gust": 36,
+     "speed": 20,
+     "gust": 40,
      "direction": "E"
     },
     "precipitation": {
      "total": 0,
-     "probability": 10
+     "probability": 20
     },
     "humidity": 70,
     "pressure": 1011,
@@ -141,11 +74,11 @@
     "start": 1797130800000,
     "symbol": 3,
     "temperature": {
-     "min": 19.62,
-     "max": 28.58
+     "min": 19.69,
+     "max": 27.28
     },
     "wind": {
-     "speed": 19,
+     "speed": 20,
      "gust": 41,
      "direction": "NE"
     },
@@ -153,10 +86,10 @@
      "total": 0,
      "probability": 20
     },
-    "humidity": 70,
-    "pressure": 1008,
-    "snowline": 3700,
-    "uv_index_max": 11.4,
+    "humidity": 72,
+    "pressure": 1007,
+    "snowline": 3800,
+    "uv_index_max": 12.6,
     "sun": {
      "in": 1797150706000,
      "mid": 1797176765000,
@@ -167,6 +100,71 @@
      "out": 1797215112000,
      "symbol": 24,
      "illumination": 17.64
+    }
+   },
+   {
+    "start": 1797217200000,
+    "symbol": 34,
+    "temperature": {
+     "min": 17.42,
+     "max": 28.11
+    },
+    "wind": {
+     "speed": 20,
+     "gust": 39,
+     "direction": "SW"
+    },
+    "precipitation": {
+     "total": 4.7,
+     "rain": 4.7,
+     "probability": 80
+    },
+    "humidity": 82,
+    "pressure": 1004,
+    "snowline": 3500,
+    "uv_index_max": 11.8,
+    "sun": {
+     "in": 1797237122000,
+     "mid": 1797263194000,
+     "out": 1797289273000
+    },
+    "moon": {
+     "in": 1797254276000,
+     "out": 1797303129000,
+     "symbol": 23,
+     "illumination": 25.42
+    }
+   },
+   {
+    "start": 1797303600000,
+    "symbol": 3,
+    "temperature": {
+     "min": 15.48,
+     "max": 26.85
+    },
+    "wind": {
+     "speed": 19,
+     "gust": 42,
+     "direction": "SW"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 62,
+    "pressure": 1009,
+    "snowline": 2900,
+    "uv_index_max": 11,
+    "sun": {
+     "in": 1797323539000,
+     "mid": 1797349623000,
+     "out": 1797375712000
+    },
+    "moon": {
+     "in": 1797344169000,
+     "out": 0,
+     "symbol": 22,
+     "illumination": 34.23
     }
    }
   ]
