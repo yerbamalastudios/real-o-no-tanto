@@ -1,63 +1,32 @@
 {
  "ok": true,
- "expiracion": 1797065400000,
+ "expiracion": 1797151800000,
  "data": {
   "hash": "72e81151000f1f0ec999a9bd9efb70ed",
   "name": "La Plata",
   "url": "https://www.meteored.com.bo/tiempo-en_La+Plata-America+Sur-Argentina-Provincia+de+Buenos+Aires-SADL-1-16930.html",
   "days": [
    {
-    "start": 1797044400000,
-    "symbol": 3,
-    "temperature": {
-     "min": 20.19,
-     "max": 27.66
-    },
-    "wind": {
-     "speed": 19,
-     "gust": 42,
-     "direction": "E"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 10
-    },
-    "humidity": 70,
-    "pressure": 1011,
-    "snowline": 3400,
-    "uv_index_max": 11.9,
-    "sun": {
-     "in": 1797064293000,
-     "mid": 1797090337000,
-     "out": 1797116390000
-    },
-    "moon": {
-     "in": 1797074427000,
-     "out": 1797126912000,
-     "symbol": 25,
-     "illumination": 11.07
-    }
-   },
-   {
     "start": 1797130800000,
-    "symbol": 4,
+    "symbol": 34,
     "temperature": {
-     "min": 20.15,
-     "max": 28.86
+     "min": 19.96,
+     "max": 28
     },
     "wind": {
-     "speed": 23,
-     "gust": 46,
+     "speed": 20,
+     "gust": 41,
      "direction": "NE"
     },
     "precipitation": {
-     "total": 0,
-     "probability": 20
+     "total": 4.7,
+     "rain": 4.7,
+     "probability": 60
     },
-    "humidity": 69,
+    "humidity": 75,
     "pressure": 1007,
-    "snowline": 3700,
-    "uv_index_max": 12.3,
+    "snowline": 3800,
+    "uv_index_max": 12.7,
     "sun": {
      "in": 1797150706000,
      "mid": 1797176765000,
@@ -74,23 +43,23 @@
     "start": 1797217200000,
     "symbol": 34,
     "temperature": {
-     "min": 19.62,
-     "max": 28.32
+     "min": 18.81,
+     "max": 26.89
     },
     "wind": {
-     "speed": 16,
-     "gust": 37,
+     "speed": 13,
+     "gust": 33,
      "direction": "S"
     },
     "precipitation": {
-     "total": 7.2,
-     "rain": 7.2,
+     "total": 20.4,
+     "rain": 20.4,
      "probability": 80
     },
-    "humidity": 85,
-    "pressure": 1005,
-    "snowline": 3700,
-    "uv_index_max": 12.7,
+    "humidity": 89,
+    "pressure": 1004,
+    "snowline": 3600,
+    "uv_index_max": 12.5,
     "sun": {
      "in": 1797237122000,
      "mid": 1797263194000,
@@ -107,23 +76,23 @@
     "start": 1797303600000,
     "symbol": 12,
     "temperature": {
-     "min": 16.52,
-     "max": 28.04
+     "min": 15.07,
+     "max": 26.95
     },
     "wind": {
-     "speed": 11,
-     "gust": 28,
-     "direction": "S"
+     "speed": 21,
+     "gust": 49,
+     "direction": "SW"
     },
     "precipitation": {
-     "total": 0.6,
-     "rain": 0.6,
-     "probability": 60
+     "total": 0.1,
+     "rain": 0.1,
+     "probability": 30
     },
     "humidity": 65,
-    "pressure": 1009,
+    "pressure": 1008,
     "snowline": 3200,
-    "uv_index_max": 11.1,
+    "uv_index_max": 11.5,
     "sun": {
      "in": 1797323539000,
      "mid": 1797349623000,
@@ -138,24 +107,24 @@
    },
    {
     "start": 1797390000000,
-    "symbol": 8,
+    "symbol": 3,
     "temperature": {
-     "min": 15.52,
-     "max": 27.92
+     "min": 13.33,
+     "max": 26.57
     },
     "wind": {
-     "speed": 12,
-     "gust": 31,
+     "speed": 11,
+     "gust": 30,
      "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 10
     },
-    "humidity": 73,
-    "pressure": 1010,
-    "snowline": 4000,
-    "uv_index_max": 11.4,
+    "humidity": 64,
+    "pressure": 1012,
+    "snowline": 4100,
+    "uv_index_max": 11.5,
     "sun": {
      "in": 1797409958000,
      "mid": 1797436052000,
@@ -166,6 +135,38 @@
      "out": 1797391041000,
      "symbol": 22,
      "illumination": 43.84
+    }
+   },
+   {
+    "start": 1797476400000,
+    "symbol": 3,
+    "temperature": {
+     "min": 18.88,
+     "max": 30.67
+    },
+    "wind": {
+     "speed": 12,
+     "gust": 30,
+     "direction": "N"
+    },
+    "precipitation": {
+     "total": 0,
+     "probability": 20
+    },
+    "humidity": 62,
+    "pressure": 1008,
+    "snowline": 3700,
+    "uv_index_max": 11.5,
+    "sun": {
+     "in": 1797496379000,
+     "mid": 1797522481000,
+     "out": 1797548587000
+    },
+    "moon": {
+     "in": 1797524077000,
+     "out": 1797478924000,
+     "symbol": 21,
+     "illumination": 53.97
     }
    }
   ]

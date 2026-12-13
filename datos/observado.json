@@ -1,16 +1,9 @@
 {
- "actualizado": "2026-12-12T01:31-03:00",
+ "actualizado": "2026-12-13T00:19-03:00",
  "errores": {},
  "estaciones": {
   "SAAR": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 33.0,
-     "tmin": 16.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 30,
@@ -89,11 +82,18 @@
      "tmin": 20.0
     },
     "2026-12-12": {
+     "llovio": true,
+     "reportes": 26,
+     "reportes_lluvia": 5,
+     "tmax": 28.0,
+     "tmin": 20.0
+    },
+    "2026-12-13": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 1,
      "reportes_lluvia": 0,
-     "tmax": 22.0,
-     "tmin": 22.0
+     "tmax": 21.0,
+     "tmin": 21.0
     }
    },
    "lat": -32.904,
@@ -102,13 +102,6 @@
   },
   "SABE": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 32.0,
-     "tmin": 24.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 29,
@@ -188,10 +181,17 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 24,
      "reportes_lluvia": 0,
-     "tmax": 24.0,
+     "tmax": 28.0,
      "tmin": 23.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 25.0,
+     "tmin": 25.0
     }
    },
    "lat": -34.559,
@@ -200,13 +200,6 @@
   },
   "SACO": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 32.0,
-     "tmin": 19.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 28,
@@ -285,11 +278,18 @@
      "tmin": 17.0
     },
     "2026-12-12": {
-     "llovio": false,
-     "reportes": 2,
-     "reportes_lluvia": 0,
-     "tmax": 18.0,
+     "llovio": true,
+     "reportes": 26,
+     "reportes_lluvia": 6,
+     "tmax": 25.0,
      "tmin": 17.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 21.0,
+     "tmin": 21.0
     }
    },
    "lat": -31.323,
@@ -298,13 +298,6 @@
   },
   "SADF": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 34.0,
-     "tmin": 19.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 25,
@@ -384,7 +377,14 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 25,
+     "reportes_lluvia": 0,
+     "tmax": 30.0,
+     "tmin": 21.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
      "reportes_lluvia": 0,
      "tmax": 23.0,
      "tmin": 23.0
@@ -396,13 +396,6 @@
   },
   "SADL": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 33.0,
-     "tmin": 21.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 25,
@@ -482,10 +475,17 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 23,
      "reportes_lluvia": 0,
-     "tmax": 20.0,
+     "tmax": 28.0,
      "tmin": 20.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 24.0,
+     "tmin": 24.0
     }
    },
    "lat": -34.972,
@@ -494,13 +494,6 @@
   },
   "SADM": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 36.0,
-     "tmin": 22.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 27,
@@ -580,10 +573,17 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 24,
      "reportes_lluvia": 0,
-     "tmax": 23.0,
+     "tmax": 31.0,
      "tmin": 22.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 24.0,
+     "tmin": 24.0
     }
    },
    "lat": -34.676,
@@ -592,13 +592,6 @@
   },
   "SADP": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 33.0,
-     "tmin": 18.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 25,
@@ -678,10 +671,17 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 24,
      "reportes_lluvia": 0,
-     "tmax": 23.0,
-     "tmin": 23.0
+     "tmax": 30.0,
+     "tmin": 22.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 22.0,
+     "tmin": 22.0
     }
    },
    "lat": -34.61,
@@ -690,13 +690,6 @@
   },
   "SAEZ": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 36.0,
-     "tmin": 21.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 25,
@@ -776,10 +769,17 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 25,
      "reportes_lluvia": 0,
-     "tmax": 23.0,
-     "tmin": 22.0
+     "tmax": 31.0,
+     "tmin": 21.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 24.0,
+     "tmin": 24.0
     }
    },
    "lat": -34.822,
@@ -788,13 +788,6 @@
   },
   "SAME": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 33.0,
-     "tmin": 23.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 25,
@@ -874,9 +867,16 @@
     },
     "2026-12-12": {
      "llovio": false,
-     "reportes": 2,
+     "reportes": 24,
      "reportes_lluvia": 0,
-     "tmax": 22.0,
+     "tmax": 31.0,
+     "tmin": 17.0
+    },
+    "2026-12-13": {
+     "llovio": false,
+     "reportes": 1,
+     "reportes_lluvia": 0,
+     "tmax": 20.0,
      "tmin": 20.0
     }
    },
@@ -886,13 +886,6 @@
   },
   "SAZM": {
    "dias": {
-    "2026-11-30": {
-     "llovio": false,
-     "reportes": 22,
-     "reportes_lluvia": 0,
-     "tmax": 30.0,
-     "tmin": 17.0
-    },
     "2026-12-01": {
      "llovio": true,
      "reportes": 31,
@@ -972,10 +965,17 @@
     },
     "2026-12-12": {
      "llovio": true,
-     "reportes": 2,
+     "reportes": 24,
      "reportes_lluvia": 1,
-     "tmax": 18.0,
+     "tmax": 22.0,
      "tmin": 17.0
+    },
+    "2026-12-13": {
+     "llovio": true,
+     "reportes": 1,
+     "reportes_lluvia": 1,
+     "tmax": 19.0,
+     "tmin": 19.0
     }
    },
    "lat": -37.934,
