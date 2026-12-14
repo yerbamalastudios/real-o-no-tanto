@@ -1,6 +1,6 @@
 {
  "ok": true,
- "expiracion": 1797151800000,
+ "expiracion": 1797216043000,
  "data": {
   "hash": "6f2daba02c3cd38daee6e2e2f572746e",
   "name": "Lomas del Mirador",
@@ -8,25 +8,25 @@
   "days": [
    {
     "start": 1797130800000,
-    "symbol": 34,
+    "symbol": 12,
     "temperature": {
-     "min": 20.89,
-     "max": 28.61
+     "min": 20.75,
+     "max": 29.75
     },
     "wind": {
-     "speed": 17,
-     "gust": 40,
+     "speed": 14,
+     "gust": 32,
      "direction": "NE"
     },
     "precipitation": {
-     "total": 4.2,
-     "rain": 4.2,
-     "probability": 60
+     "total": 0.3,
+     "rain": 0.3,
+     "probability": 70
     },
-    "humidity": 69,
+    "humidity": 65,
     "pressure": 1006,
-    "snowline": 3700,
-    "uv_index_max": 12.8,
+    "snowline": 3900,
+    "uv_index_max": 12.7,
     "sun": {
      "in": 1797150890000,
      "mid": 1797176903000,
@@ -43,22 +43,22 @@
     "start": 1797217200000,
     "symbol": 34,
     "temperature": {
-     "min": 19,
-     "max": 28.42
+     "min": 18.77,
+     "max": 26.37
     },
     "wind": {
-     "speed": 15,
-     "gust": 40,
-     "direction": "SW"
+     "speed": 16,
+     "gust": 45,
+     "direction": "S"
     },
     "precipitation": {
-     "total": 5,
-     "rain": 5,
-     "probability": 70
+     "total": 18.1,
+     "rain": 18.1,
+     "probability": 80
     },
-    "humidity": 80,
-    "pressure": 1004,
-    "snowline": 3600,
+    "humidity": 81,
+    "pressure": 1005,
+    "snowline": 3500,
     "uv_index_max": 12.5,
     "sun": {
      "in": 1797237305000,
@@ -74,24 +74,24 @@
    },
    {
     "start": 1797303600000,
-    "symbol": 1,
+    "symbol": 3,
     "temperature": {
-     "min": 16.57,
-     "max": 28.14
+     "min": 15.29,
+     "max": 26.93
     },
     "wind": {
-     "speed": 18,
-     "gust": 45,
+     "speed": 16,
+     "gust": 42,
      "direction": "SW"
     },
     "precipitation": {
      "total": 0,
-     "probability": 10
+     "probability": 20
     },
-    "humidity": 60,
-    "pressure": 1008,
-    "snowline": 3300,
-    "uv_index_max": 11.5,
+    "humidity": 65,
+    "pressure": 1009,
+    "snowline": 3200,
+    "uv_index_max": 11.6,
     "sun": {
      "in": 1797323723000,
      "mid": 1797349760000,
@@ -108,22 +108,22 @@
     "start": 1797390000000,
     "symbol": 3,
     "temperature": {
-     "min": 15.69,
-     "max": 30.03
+     "min": 16.16,
+     "max": 28.33
     },
     "wind": {
-     "speed": 12,
-     "gust": 37,
+     "speed": 10,
+     "gust": 27,
      "direction": "NE"
     },
     "precipitation": {
      "total": 0,
      "probability": 0
     },
-    "humidity": 53,
+    "humidity": 65,
     "pressure": 1011,
     "snowline": 4100,
-    "uv_index_max": 11.6,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1797410142000,
      "mid": 1797436189000,
@@ -140,11 +140,11 @@
     "start": 1797476400000,
     "symbol": 4,
     "temperature": {
-     "min": 20.79,
-     "max": 34.06
+     "min": 19.61,
+     "max": 32.08
     },
     "wind": {
-     "speed": 11,
+     "speed": 8,
      "gust": 37,
      "direction": "W"
     },
@@ -152,10 +152,10 @@
      "total": 0,
      "probability": 20
     },
-    "humidity": 42,
+    "humidity": 55,
     "pressure": 1007,
     "snowline": 3800,
-    "uv_index_max": 11.5,
+    "uv_index_max": 11.6,
     "sun": {
      "in": 1797496563000,
      "mid": 1797522618000,
