@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T02:14-03:00",
+ "actualizado": "2026-12-16T17:25-03:00",
  "lugares": [
   {
    "actualizado": "2026-10-15T21:00-03:00",
@@ -7,7 +7,7 @@
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
-     "n": 1
+     "n": 2
     },
     "meteored_buscado": "Lomas del Mirador",
     "meteored_hash": "6f2daba02c3cd38daee6e2e2f572746e",
@@ -1277,32 +1277,32 @@
       "2026-12-16": {
        "lluvia": null,
        "prob": null,
-       "tmax": 32.09,
-       "tmin": 17.01
+       "tmax": 31.7,
+       "tmin": 16.59
       },
       "2026-12-17": {
-       "lluvia": 1.5,
+       "lluvia": 2.1,
        "prob": null,
-       "tmax": 35.46,
-       "tmin": 22.03
+       "tmax": 34.5,
+       "tmin": 22.13
       },
       "2026-12-18": {
-       "lluvia": 5.9,
+       "lluvia": 8.0,
        "prob": null,
-       "tmax": 30.37,
-       "tmin": 19.22
+       "tmax": 29.95,
+       "tmin": 19.79
       },
       "2026-12-19": {
        "lluvia": null,
        "prob": null,
-       "tmax": 30.34,
-       "tmin": 20.2
+       "tmax": 28.53,
+       "tmin": 19.65
       },
       "2026-12-20": {
-       "lluvia": 7.0,
+       "lluvia": 0.9,
        "prob": null,
-       "tmax": 26.59,
-       "tmin": 20.15
+       "tmax": 29.4,
+       "tmin": 21.62
       }
      }
     }
@@ -13093,9 +13093,7 @@
    "nombre": "Pilar"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/1751f8edd24f2c520e02d1151500dc7c {\"ok\":false,\"expiracion\":1797398062229,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13111,9 +13109,7 @@
    "nombre": "Ezeiza"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/838217e4056284d47920f99d6029d046 {\"ok\":false,\"expiracion\":1797398062389,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13129,9 +13125,7 @@
    "nombre": "Moreno"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/93353c11201dee175bf24d36d7343bc8 {\"ok\":false,\"expiracion\":1797398062530,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13147,9 +13141,7 @@
    "nombre": "Mar del Plata"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/0ed365e820ff647674aa5dece697e4e9 {\"ok\":false,\"expiracion\":1797398062728,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13165,9 +13157,7 @@
    "nombre": "Rosario"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/85d2a08418f36e010aa1d49b49d35f56 {\"ok\":false,\"expiracion\":1797398062861,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13183,9 +13173,7 @@
    "nombre": "Córdoba"
   },
   {
-   "errores": {
-    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/8e70c1902671aab8fe47e9824359af39 {\"ok\":false,\"expiracion\":1797398062990,\"info\":{\"message\":\"Quota Exceeded\"}}"
-   },
+   "errores": {},
    "estado": {
     "llamadas_meteored": {
      "fecha": "2026-12-16",
@@ -13203,6 +13191,6 @@
  ],
  "uso_meteored": {
   "fecha": "2026-12-16",
-  "n": 16
+  "n": 17
  }
 }
