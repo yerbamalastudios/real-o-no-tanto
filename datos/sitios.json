@@ -1,53 +1,19 @@
 {
- "actualizado": "2026-12-16T17:25-03:00",
+ "actualizado": "2026-12-17T14:20-03:00",
  "lugares": [
   {
    "actualizado": "2026-10-15T21:00-03:00",
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
-     "n": 2
+     "fecha": "2026-12-17",
+     "n": 1
     },
     "meteored_buscado": "Lomas del Mirador",
     "meteored_hash": "6f2daba02c3cd38daee6e2e2f572746e",
     "meteored_lugar": "Lomas del Mirador"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 26.84,
-       "tmin": 15.75
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 18.77,
-       "tmin": 11.72
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 22.05,
-       "tmin": 9.12
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.32,
-       "tmin": 12.11
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 27.6,
-       "tmin": 15.67
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -1305,6 +1271,40 @@
        "tmin": 21.62
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 6.6,
+       "prob": null,
+       "tmax": 32.0,
+       "tmin": 21.37
+      },
+      "2026-12-18": {
+       "lluvia": 7.1,
+       "prob": null,
+       "tmax": 29.81,
+       "tmin": 19.0
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 28.1,
+       "tmin": 19.46
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 32.06,
+       "tmin": 22.14
+      },
+      "2026-12-21": {
+       "lluvia": 12.7,
+       "prob": null,
+       "tmax": 31.64,
+       "tmin": 21.12
+      }
+     }
     }
    },
    "lat": -34.66,
@@ -1315,7 +1315,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Buenos Aires",
@@ -1323,40 +1323,6 @@
     "meteored_lugar": "Buenos Aires"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.2,
-       "prob": null,
-       "tmax": 25.19,
-       "tmin": 16.81
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 18.8,
-       "tmin": 12.14
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 19.58,
-       "tmin": 10.34
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 23.7,
-       "tmin": 13.71
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.54,
-       "tmin": 16.54
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -2614,6 +2580,40 @@
        "tmin": 20.33
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 6.3,
+       "prob": null,
+       "tmax": 31.47,
+       "tmin": 22.08
+      },
+      "2026-12-18": {
+       "lluvia": 8.3,
+       "prob": null,
+       "tmax": 29.31,
+       "tmin": 19.44
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 26.49,
+       "tmin": 20.38
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 29.94,
+       "tmin": 22.79
+      },
+      "2026-12-21": {
+       "lluvia": 13.2,
+       "prob": null,
+       "tmax": 30.25,
+       "tmin": 21.24
+      }
+     }
     }
    },
    "lat": -34.61,
@@ -2624,7 +2624,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Morón",
@@ -2632,40 +2632,6 @@
     "meteored_lugar": "Moron"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 26.78,
-       "tmin": 15.12
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 18.42,
-       "tmin": 11.55
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 22.52,
-       "tmin": 8.88
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.72,
-       "tmin": 11.48
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 27.64,
-       "tmin": 15.16
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -3923,6 +3889,40 @@
        "tmin": 20.23
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 7.2,
+       "prob": null,
+       "tmax": 31.37,
+       "tmin": 20.97
+      },
+      "2026-12-18": {
+       "lluvia": 5.9,
+       "prob": null,
+       "tmax": 29.83,
+       "tmin": 18.94
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 28.59,
+       "tmin": 19.32
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 32.17,
+       "tmin": 21.98
+      },
+      "2026-12-21": {
+       "lluvia": 12.3,
+       "prob": null,
+       "tmax": 31.65,
+       "tmin": 21.02
+      }
+     }
     }
    },
    "lat": -34.65,
@@ -3933,7 +3933,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "González Catán",
@@ -3941,40 +3941,6 @@
     "meteored_lugar": "Gonzalez Catan"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.1,
-       "prob": null,
-       "tmax": 26.07,
-       "tmin": 14.62
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 17.89,
-       "tmin": 10.74
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 21.91,
-       "tmin": 7.92
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.12,
-       "tmin": 11.12
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 26.86,
-       "tmin": 14.89
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -5232,6 +5198,40 @@
        "tmin": 20.09
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 7.8,
+       "prob": null,
+       "tmax": 30.88,
+       "tmin": 20.18
+      },
+      "2026-12-18": {
+       "lluvia": 5.4,
+       "prob": null,
+       "tmax": 29.9,
+       "tmin": 18.6
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 29.17,
+       "tmin": 18.68
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 32.1,
+       "tmin": 21.14
+      },
+      "2026-12-21": {
+       "lluvia": 7.1,
+       "prob": null,
+       "tmax": 31.75,
+       "tmin": 20.89
+      }
+     }
     }
    },
    "lat": -34.77,
@@ -5242,7 +5242,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Lomas de Zamora",
@@ -5250,40 +5250,6 @@
     "meteored_lugar": "Lomas de Zamora"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.5,
-       "prob": null,
-       "tmax": 26.35,
-       "tmin": 15.96
-      },
-      "2026-11-07": {
-       "lluvia": 0.1,
-       "prob": null,
-       "tmax": 18.59,
-       "tmin": 11.44
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 21.51,
-       "tmin": 8.25
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 24.8,
-       "tmin": 12.34
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 27.24,
-       "tmin": 16.0
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -6541,6 +6507,40 @@
        "tmin": 20.25
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 7.7,
+       "prob": null,
+       "tmax": 31.87,
+       "tmin": 20.95
+      },
+      "2026-12-18": {
+       "lluvia": 6.1,
+       "prob": null,
+       "tmax": 29.81,
+       "tmin": 18.87
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 28.29,
+       "tmin": 18.76
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 31.69,
+       "tmin": 21.73
+      },
+      "2026-12-21": {
+       "lluvia": 10.8,
+       "prob": null,
+       "tmax": 31.46,
+       "tmin": 20.45
+      }
+     }
     }
    },
    "lat": -34.76,
@@ -6551,7 +6551,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Quilmes",
@@ -6559,40 +6559,6 @@
     "meteored_lugar": "Quilmes"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.7,
-       "prob": null,
-       "tmax": 24.73,
-       "tmin": 16.27
-      },
-      "2026-11-07": {
-       "lluvia": 0.2,
-       "prob": null,
-       "tmax": 18.4,
-       "tmin": 11.71
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 19.09,
-       "tmin": 8.63
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 23.02,
-       "tmin": 12.9
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 24.78,
-       "tmin": 16.27
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -7850,6 +7816,40 @@
        "tmin": 20.21
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 8.1,
+       "prob": null,
+       "tmax": 30.86,
+       "tmin": 21.31
+      },
+      "2026-12-18": {
+       "lluvia": 6.9,
+       "prob": null,
+       "tmax": 29.57,
+       "tmin": 18.99
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 27.07,
+       "tmin": 19.33
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 29.71,
+       "tmin": 22.15
+      },
+      "2026-12-21": {
+       "lluvia": 11.7,
+       "prob": null,
+       "tmax": 29.95,
+       "tmin": 20.02
+      }
+     }
     }
    },
    "lat": -34.72,
@@ -7860,7 +7860,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "La Plata",
@@ -7868,40 +7868,6 @@
     "meteored_lugar": "La Plata"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.13,
-       "tmin": 15.15
-      },
-      "2026-11-07": {
-       "lluvia": 1.0,
-       "prob": null,
-       "tmax": 18.0,
-       "tmin": 10.37
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 19.86,
-       "tmin": 7.2
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 22.77,
-       "tmin": 11.67
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.16,
-       "tmin": 15.16
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -9159,6 +9125,40 @@
        "tmin": 19.66
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 8.0,
+       "prob": null,
+       "tmax": 30.71,
+       "tmin": 20.54
+      },
+      "2026-12-18": {
+       "lluvia": 5.8,
+       "prob": null,
+       "tmax": 29.49,
+       "tmin": 18.97
+      },
+      "2026-12-19": {
+       "lluvia": 0.1,
+       "prob": null,
+       "tmax": 27.28,
+       "tmin": 18.24
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 30.04,
+       "tmin": 21.29
+      },
+      "2026-12-21": {
+       "lluvia": 18.4,
+       "prob": null,
+       "tmax": 30.03,
+       "tmin": 19.99
+      }
+     }
     }
    },
    "lat": -34.92,
@@ -9169,7 +9169,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "San Isidro",
@@ -9177,40 +9177,6 @@
     "meteored_lugar": "San Isidro"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.1,
-       "prob": null,
-       "tmax": 25.0,
-       "tmin": 14.8
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 18.65,
-       "tmin": 12.26
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 19.66,
-       "tmin": 9.45
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 24.06,
-       "tmin": 11.25
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.84,
-       "tmin": 14.78
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -10468,6 +10434,40 @@
        "tmin": 20.68
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 2.6,
+       "prob": null,
+       "tmax": 31.06,
+       "tmin": 21.18
+      },
+      "2026-12-18": {
+       "lluvia": 10.3,
+       "prob": null,
+       "tmax": 29.49,
+       "tmin": 19.12
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 26.73,
+       "tmin": 21.11
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 30.18,
+       "tmin": 22.58
+      },
+      "2026-12-21": {
+       "lluvia": 14.3,
+       "prob": null,
+       "tmax": 31.65,
+       "tmin": 21.35
+      }
+     }
     }
    },
    "lat": -34.47,
@@ -10478,7 +10478,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "San Miguel",
@@ -10486,40 +10486,6 @@
     "meteored_lugar": "San Miguel del Monte"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 1.5,
-       "prob": null,
-       "tmax": 25.73,
-       "tmin": 14.36
-      },
-      "2026-11-07": {
-       "lluvia": 0.1,
-       "prob": null,
-       "tmax": 17.34,
-       "tmin": 9.68
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 20.9,
-       "tmin": 6.38
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 24.0,
-       "tmin": 9.37
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.85,
-       "tmin": 13.8
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -11777,6 +11743,40 @@
        "tmin": 18.4
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 7.9,
+       "prob": null,
+       "tmax": 28.77,
+       "tmin": 18.95
+      },
+      "2026-12-18": {
+       "lluvia": 7.1,
+       "prob": null,
+       "tmax": 28.93,
+       "tmin": 18.23
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 29.36,
+       "tmin": 17.31
+      },
+      "2026-12-20": {
+       "lluvia": 0.6,
+       "prob": null,
+       "tmax": 30.97,
+       "tmin": 18.91
+      },
+      "2026-12-21": {
+       "lluvia": 4.8,
+       "prob": null,
+       "tmax": 29.7,
+       "tmin": 19.91
+      }
+     }
     }
    },
    "lat": -34.54,
@@ -11787,7 +11787,7 @@
    "errores": {},
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Pilar",
@@ -11795,40 +11795,6 @@
     "meteored_lugar": "Pilar"
    },
    "hist": {
-    "2026-11-06": {
-     "meteored": {
-      "2026-11-06": {
-       "lluvia": 0.8,
-       "prob": null,
-       "tmax": 25.75,
-       "tmin": 13.49
-      },
-      "2026-11-07": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 18.15,
-       "tmin": 10.6
-      },
-      "2026-11-08": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 21.65,
-       "tmin": 7.85
-      },
-      "2026-11-09": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 24.7,
-       "tmin": 9.43
-      },
-      "2026-11-10": {
-       "lluvia": null,
-       "prob": null,
-       "tmax": 25.95,
-       "tmin": 13.64
-      }
-     }
-    },
     "2026-11-07": {
      "meteored": {
       "2026-11-07": {
@@ -13086,6 +13052,40 @@
        "tmin": 20.63
       }
      }
+    },
+    "2026-12-17": {
+     "meteored": {
+      "2026-12-17": {
+       "lluvia": 3.8,
+       "prob": null,
+       "tmax": 29.88,
+       "tmin": 19.31
+      },
+      "2026-12-18": {
+       "lluvia": 11.3,
+       "prob": null,
+       "tmax": 29.94,
+       "tmin": 18.71
+      },
+      "2026-12-19": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 29.1,
+       "tmin": 19.72
+      },
+      "2026-12-20": {
+       "lluvia": null,
+       "prob": null,
+       "tmax": 31.84,
+       "tmin": 21.45
+      },
+      "2026-12-21": {
+       "lluvia": 12.5,
+       "prob": null,
+       "tmax": 31.9,
+       "tmin": 20.76
+      }
+     }
     }
    },
    "lat": -34.46,
@@ -13093,10 +13093,12 @@
    "nombre": "Pilar"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/1751f8edd24f2c520e02d1151500dc7c {\"ok\":false,\"expiracion\":1797528038898,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Ezeiza",
@@ -13109,10 +13111,12 @@
    "nombre": "Ezeiza"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/838217e4056284d47920f99d6029d046 {\"ok\":false,\"expiracion\":1797528039069,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Moreno",
@@ -13125,10 +13129,12 @@
    "nombre": "Moreno"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/93353c11201dee175bf24d36d7343bc8 {\"ok\":false,\"expiracion\":1797528039219,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Mar del Plata",
@@ -13141,10 +13147,12 @@
    "nombre": "Mar del Plata"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/0ed365e820ff647674aa5dece697e4e9 {\"ok\":false,\"expiracion\":1797528039397,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Rosario",
@@ -13157,10 +13165,12 @@
    "nombre": "Rosario"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/85d2a08418f36e010aa1d49b49d35f56 {\"ok\":false,\"expiracion\":1797528039569,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Córdoba",
@@ -13173,10 +13183,12 @@
    "nombre": "Córdoba"
   },
   {
-   "errores": {},
+   "errores": {
+    "Meteored": "RuntimeError: HTTP 429 en /api/forecast/v2/daily/8e70c1902671aab8fe47e9824359af39 {\"ok\":false,\"expiracion\":1797528039733,\"info\":{\"message\":\"Quota Exceeded\"}}"
+   },
    "estado": {
     "llamadas_meteored": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-17",
      "n": 1
     },
     "meteored_buscado": "Mendoza",
@@ -13190,7 +13202,7 @@
   }
  ],
  "uso_meteored": {
-  "fecha": "2026-12-16",
-  "n": 17
+  "fecha": "2026-12-17",
+  "n": 16
  }
 }

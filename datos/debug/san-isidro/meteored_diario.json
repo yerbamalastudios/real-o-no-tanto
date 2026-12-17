@@ -1,64 +1,32 @@
 {
  "ok": true,
- "expiracion": 1797410700000,
+ "expiracion": 1797540120000,
  "data": {
   "hash": "c58e3e06abd76c09e3da6bc40c98e51e",
   "name": "San Isidro",
   "url": "https://www.meteored.cl/tiempo-en_San+Isidro-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-321754.html",
   "days": [
    {
-    "start": 1797390000000,
-    "symbol": 3,
-    "temperature": {
-     "min": 17.02,
-     "max": 29.88
-    },
-    "wind": {
-     "speed": 10,
-     "gust": 29,
-     "direction": "NE"
-    },
-    "precipitation": {
-     "total": 0,
-     "probability": 0
-    },
-    "humidity": 58,
-    "pressure": 1011,
-    "snowline": 4000,
-    "uv_index_max": 12.2,
-    "sun": {
-     "in": 1797410169000,
-     "mid": 1797436188000,
-     "out": 1797462212000
-    },
-    "moon": {
-     "in": 1797434231000,
-     "out": 1797391163000,
-     "symbol": 22,
-     "illumination": 43.84
-    }
-   },
-   {
     "start": 1797476400000,
-    "symbol": 12,
+    "symbol": 34,
     "temperature": {
-     "min": 21.25,
-     "max": 34.55
+     "min": 21.18,
+     "max": 31.06
     },
     "wind": {
-     "speed": 19,
-     "gust": 40,
+     "speed": 20,
+     "gust": 44,
      "direction": "NW"
     },
     "precipitation": {
-     "total": 0.3,
-     "rain": 0.3,
-     "probability": 70
+     "total": 2.6,
+     "rain": 2.6,
+     "probability": 80
     },
-    "humidity": 54,
-    "pressure": 1006,
+    "humidity": 62,
+    "pressure": 1007,
     "snowline": 3700,
-    "uv_index_max": 12.2,
+    "uv_index_max": 12.4,
     "sun": {
      "in": 1797496590000,
      "mid": 1797522617000,
@@ -75,23 +43,23 @@
     "start": 1797562800000,
     "symbol": 34,
     "temperature": {
-     "min": 19.55,
-     "max": 30.15
+     "min": 19.12,
+     "max": 29.49
     },
     "wind": {
-     "speed": 16,
-     "gust": 32,
+     "speed": 15,
+     "gust": 36,
      "direction": "E"
     },
     "precipitation": {
-     "total": 5.1,
-     "rain": 5.1,
+     "total": 10.3,
+     "rain": 10.3,
      "probability": 80
     },
-    "humidity": 73,
-    "pressure": 1007,
+    "humidity": 75,
+    "pressure": 1006,
     "snowline": 3900,
-    "uv_index_max": 11.8,
+    "uv_index_max": 12.3,
     "sun": {
      "in": 1797583013000,
      "mid": 1797609047000,
@@ -108,8 +76,8 @@
     "start": 1797649200000,
     "symbol": 3,
     "temperature": {
-     "min": 20.62,
-     "max": 29.63
+     "min": 21.11,
+     "max": 26.73
     },
     "wind": {
      "speed": 18,
@@ -120,7 +88,7 @@
      "total": 0,
      "probability": 20
     },
-    "humidity": 68,
+    "humidity": 78,
     "pressure": 1011,
     "snowline": 3700,
     "uv_index_max": 11.6,
@@ -138,25 +106,24 @@
    },
    {
     "start": 1797735600000,
-    "symbol": 34,
+    "symbol": 4,
     "temperature": {
-     "min": 20.68,
-     "max": 26.38
+     "min": 22.58,
+     "max": 30.18
     },
     "wind": {
-     "speed": 17,
-     "gust": 42,
-     "direction": "SE"
+     "speed": 15,
+     "gust": 28,
+     "direction": "E"
     },
     "precipitation": {
-     "total": 4.9,
-     "rain": 4.9,
-     "probability": 70
+     "total": 0,
+     "probability": 20
     },
-    "humidity": 80,
-    "pressure": 1010,
-    "snowline": 3800,
-    "uv_index_max": 12.1,
+    "humidity": 70,
+    "pressure": 1012,
+    "snowline": 3700,
+    "uv_index_max": 11.9,
     "sun": {
      "in": 1797755864000,
      "mid": 1797781906000,
@@ -167,6 +134,39 @@
      "out": 1797743484000,
      "symbol": 18,
      "illumination": 83.55
+    }
+   },
+   {
+    "start": 1797822000000,
+    "symbol": 34,
+    "temperature": {
+     "min": 21.35,
+     "max": 31.65
+    },
+    "wind": {
+     "speed": 17,
+     "gust": 34,
+     "direction": "NE"
+    },
+    "precipitation": {
+     "total": 14.3,
+     "rain": 14.3,
+     "probability": 70
+    },
+    "humidity": 80,
+    "pressure": 1008,
+    "snowline": 4100,
+    "uv_index_max": 12.5,
+    "sun": {
+     "in": 1797842292000,
+     "mid": 1797868336000,
+     "out": 1797894380000
+    },
+    "moon": {
+     "in": 1797886189000,
+     "out": 1797832260000,
+     "symbol": 17,
+     "illumination": 91.28
     }
    }
   ]
