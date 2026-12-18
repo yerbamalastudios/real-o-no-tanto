@@ -1,65 +1,32 @@
 {
  "ok": true,
- "expiracion": 1797540120000,
+ "expiracion": 1797626460000,
  "data": {
   "hash": "c58e3e06abd76c09e3da6bc40c98e51e",
   "name": "San Isidro",
   "url": "https://www.meteored.cl/tiempo-en_San+Isidro-America+Sur-Argentina-Provincia+de+Buenos+Aires--1-321754.html",
   "days": [
    {
-    "start": 1797476400000,
-    "symbol": 34,
-    "temperature": {
-     "min": 21.18,
-     "max": 31.06
-    },
-    "wind": {
-     "speed": 20,
-     "gust": 44,
-     "direction": "NW"
-    },
-    "precipitation": {
-     "total": 2.6,
-     "rain": 2.6,
-     "probability": 80
-    },
-    "humidity": 62,
-    "pressure": 1007,
-    "snowline": 3700,
-    "uv_index_max": 12.4,
-    "sun": {
-     "in": 1797496590000,
-     "mid": 1797522617000,
-     "out": 1797548649000
-    },
-    "moon": {
-     "in": 1797524209000,
-     "out": 1797479063000,
-     "symbol": 21,
-     "illumination": 53.97
-    }
-   },
-   {
     "start": 1797562800000,
     "symbol": 34,
     "temperature": {
-     "min": 19.12,
-     "max": 29.49
+     "min": 19.86,
+     "max": 29.36
     },
     "wind": {
      "speed": 15,
-     "gust": 36,
-     "direction": "E"
+     "gust": 34,
+     "direction": "SE"
     },
     "precipitation": {
-     "total": 10.3,
-     "rain": 10.3,
-     "probability": 80
+     "total": 0.9,
+     "rain": 0.9,
+     "probability": 70
     },
-    "humidity": 75,
-    "pressure": 1006,
-    "snowline": 3900,
-    "uv_index_max": 12.3,
+    "humidity": 77,
+    "pressure": 1007,
+    "snowline": 3800,
+    "uv_index_max": 12.2,
     "sun": {
      "in": 1797583013000,
      "mid": 1797609047000,
@@ -76,21 +43,21 @@
     "start": 1797649200000,
     "symbol": 3,
     "temperature": {
-     "min": 21.11,
-     "max": 26.73
+     "min": 20.84,
+     "max": 28.81
     },
     "wind": {
      "speed": 18,
-     "gust": 35,
-     "direction": "E"
+     "gust": 36,
+     "direction": "SE"
     },
     "precipitation": {
      "total": 0,
-     "probability": 20
+     "probability": 10
     },
-    "humidity": 78,
-    "pressure": 1011,
-    "snowline": 3700,
+    "humidity": 75,
+    "pressure": 1010,
+    "snowline": 3800,
     "uv_index_max": 11.6,
     "sun": {
      "in": 1797669437000,
@@ -106,24 +73,25 @@
    },
    {
     "start": 1797735600000,
-    "symbol": 4,
+    "symbol": 34,
     "temperature": {
-     "min": 22.58,
-     "max": 30.18
+     "min": 20.34,
+     "max": 29.01
     },
     "wind": {
-     "speed": 15,
-     "gust": 28,
-     "direction": "E"
+     "speed": 16,
+     "gust": 40,
+     "direction": "SE"
     },
     "precipitation": {
-     "total": 0,
-     "probability": 20
+     "total": 6.2,
+     "rain": 6.2,
+     "probability": 60
     },
-    "humidity": 70,
-    "pressure": 1012,
-    "snowline": 3700,
-    "uv_index_max": 11.9,
+    "humidity": 77,
+    "pressure": 1011,
+    "snowline": 3600,
+    "uv_index_max": 12.4,
     "sun": {
      "in": 1797755864000,
      "mid": 1797781906000,
@@ -140,23 +108,23 @@
     "start": 1797822000000,
     "symbol": 34,
     "temperature": {
-     "min": 21.35,
-     "max": 31.65
+     "min": 22.24,
+     "max": 32.58
     },
     "wind": {
-     "speed": 17,
-     "gust": 34,
+     "speed": 14,
+     "gust": 30,
      "direction": "NE"
     },
     "precipitation": {
-     "total": 14.3,
-     "rain": 14.3,
-     "probability": 70
+     "total": 8.8,
+     "rain": 8.8,
+     "probability": 80
     },
-    "humidity": 80,
-    "pressure": 1008,
-    "snowline": 4100,
-    "uv_index_max": 12.5,
+    "humidity": 79,
+    "pressure": 1009,
+    "snowline": 4000,
+    "uv_index_max": 12.8,
     "sun": {
      "in": 1797842292000,
      "mid": 1797868336000,
@@ -167,6 +135,39 @@
      "out": 1797832260000,
      "symbol": 17,
      "illumination": 91.28
+    }
+   },
+   {
+    "start": 1797908400000,
+    "symbol": 12,
+    "temperature": {
+     "min": 21.66,
+     "max": 30.22
+    },
+    "wind": {
+     "speed": 16,
+     "gust": 28,
+     "direction": "E"
+    },
+    "precipitation": {
+     "total": 1.2,
+     "rain": 1.2,
+     "probability": 80
+    },
+    "humidity": 78,
+    "pressure": 1007,
+    "snowline": 4200,
+    "uv_index_max": 12.5,
+    "sun": {
+     "in": 1797928722000,
+     "mid": 1797954766000,
+     "out": 1797980809000
+    },
+    "moon": {
+     "in": 1797977021000,
+     "out": 1797921606000,
+     "symbol": 16,
+     "illumination": 96.85
     }
    }
   ]
